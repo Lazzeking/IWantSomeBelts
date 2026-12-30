@@ -7,7 +7,7 @@
     "Lazzeking"
   ],
   "description": "Recipes and tool slots for vanilla belts, from a cattail cord up to the heavy tool belt. Requires Salty's Tool Belt.",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "dependencies": {
     "game": "1.22.0",
     "toolbelt": "0.3.6"

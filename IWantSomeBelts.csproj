@@ -7,8 +7,8 @@
     <Nullable>enable</Nullable>
     <RootNamespace>IWantSomeBelts</RootNamespace>
     <AssemblyName>IWantSomeBelts</AssemblyName>
-    <!-- Flatpak 1.22.7. Export VINTAGE_STORY to override this if the install moves. -->
-    <VINTAGE_STORY Condition="'$(VINTAGE_STORY)' == ''">/var/lib/flatpak/app/at.vintagestory.VintageStory/x86_64/stable/d62c776d061c9e8e6d8148d7665303d3873872ec2d4cec14d2dd2e2ece3b8121/files/extra/vintagestory</VINTAGE_STORY>
+    <!-- Active flatpak install. Export VINTAGE_STORY to override this if the install moves. -->
+    <VINTAGE_STORY Condition="'$(VINTAGE_STORY)' == ''">/var/lib/flatpak/app/at.vintagestory.VintageStory/current/active/files/extra/vintagestory</VINTAGE_STORY>
   </PropertyGroup>
 
   <ItemGroup>
